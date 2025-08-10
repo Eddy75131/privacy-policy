@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy</title>
+</head>
+<body>
+    <h1>Privacy Policy per l'Applicazione</h1>
+    <p>Questa applicazione raccoglie solo i dati necessari per consentire l'accesso tramite il login Amazon. Non raccogliamo informazioni sensibili e non condividiamo i tuoi dati con terzi.</p>
+
+    <h2>1. Dati Raccolti</h2>
+    <p>Quando utilizzi questa applicazione, raccogliamo i seguenti dati:</p>
+    <ul>
+        <li><strong>Nome e Cognome</strong> (dal profilo Amazon per identificare l'utente).</li>
+        <li><strong>Indirizzo Email</strong> (se necessario, per l'autenticazione via Amazon).</li>
+        <li><strong>Access Token</strong> (usato per effettuare richieste API a Amazon e autenticare l'utente).</li>
+    </ul>
+
+    <h2>2. Finalità del Trattamento dei Dati</h2>
+    <p>I dati che raccogliamo sono utilizzati per le seguenti finalità:</p>
+    <ul>
+        <li>Autenticazione tramite Amazon per l'accesso all'applicazione.</li>
+        <li>Invio di comandi per spegnere il computer dell'utente in modo sicuro e controllato.</li>
+    </ul>
+
+    <h2>3. Condivisione dei Dati</h2>
+    <p>I tuoi dati non vengono condivisi con terze parti. I dati raccolti sono trattati solo per le finalità indicate sopra e sono gestiti localmente sul tuo computer.</p>
+
+    <h2>4. Sicurezza dei Dati</h2>
+    <p>Adottiamo misure di sicurezza per proteggere i dati che raccogliamo, come la crittografia dei token di accesso. I tuoi dati sono trattati in modo sicuro e non vengono mai condivisi con server esterni, eccetto per l'autenticazione tramite Amazon.</p>
+
+    <h2>5. Diritti degli Utenti</h2>
+    <p>Hai il diritto di:</p>
+    <ul>
+        <li>Accedere ai tuoi dati raccolti e richiederne una copia.</li>
+        <li>Chiedere la cancellazione dei tuoi dati.</li>
+        <li>Opposizione al trattamento dei tuoi dati.</li>
+    </ul>
+    <p>Per esercitare questi diritti, puoi contattarci all'indirizzo email <a href="mailto:amazskillturnoff@gmail.com">amazskillturnoff@gmail.com</a>.</p>
+
+    <h2>6. Contatti</h2>
+    <p>Se hai domande o dubbi sulla privacy policy, puoi contattarci all'indirizzo email <a href="mailto:amazskillturnoff@gmail.com">amazskillturnoff@gmail.com</a>.</p>
+
+    <h2>7. Data di Entrata in Vigore</h2>
+    <p>Questa Privacy Policy entra in vigore dal 1° gennaio 2025.</p>
+</body>
+</html>
